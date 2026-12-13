@@ -12,9 +12,9 @@ jobs:
     steps:
        - uses: actions/checkout@v2
        - name: Setup Python
-         uses: actions/setup-python@v1
+         uses: actions/setup-python@v6
          with:
-          python-version: 3.9
+          python-version: "3.11"
        - name: Install requirements
          run: pip3 install -r requirements.txt
        - name: Run File-Indexer
